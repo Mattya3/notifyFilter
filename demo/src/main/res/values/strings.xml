@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">NotifyFilter Demo Sender</string>
+    <string name="channel_name">Verification Notifications</string>
+    <string name="channel_description">Notifications for filter verification</string>
+
+    <string name="label_template">Template</string>
+    <string name="label_app_name">Display App Name (sub text)</string>
+    <string name="label_title">Title</string>
+    <string name="label_text">Text</string>
+    <string name="label_big_text">Expanded Text (optional)</string>
+    <string name="label_notification_id">Notification ID</string>
+
+    <string name="hint_app_name">e.g. LINE</string>
+    <string name="hint_title">e.g. Taro</string>
+    <string name="hint_text">e.g. Message body</string>
+    <string name="hint_big_text">Long body displayed when expanded</string>
+    <string name="hint_notification_id">Same ID overwrites previous notification</string>
+
+    <string name="button_send">Send Notification</string>
+
+    <string-array name="template_names">
+        <item>LINE-like</item>
+        <item>Slack-like</item>
+        <item>Gmail-like</item>
+    </string-array>
+</resources>

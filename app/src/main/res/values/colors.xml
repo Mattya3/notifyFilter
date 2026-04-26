@@ -1,0 +1,16 @@
+<resources>
+    <color name="primary">#1B5E9D</color>
+    <color name="onPrimary">#FFFFFF</color>
+    <color name="background">#F6F9FF</color>
+    <color name="notificationSurface">#FFFFFF</color>
+    <color name="notificationStroke">#DCE4EE</color>
+    <color name="notificationPrimaryText">#1A1C1E</color>
+    <color name="notificationSecondaryText">#5A6068</color>
+    <color name="notificationMetaText">#6C727A</color>
+    <color name="notificationIconFallbackBg">#DDE8F5</color>
+    <color name="notificationIconFallbackText">#24496D</color>
+    <color name="notificationChipAllowedBg">#E8F6ED</color>
+    <color name="notificationChipAllowedText">#1F6D3E</color>
+    <color name="notificationChipBlockedBg">#FDECEF</color>
+    <color name="notificationChipBlockedText">#9F2F3A</color>
+</resources>
